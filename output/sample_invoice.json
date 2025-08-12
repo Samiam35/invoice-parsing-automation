@@ -1,0 +1,10 @@
+{
+    "file_name": "sample_invoice.pdf",
+    "parsed_fields": {
+        "invoice_number": "INV-1001",
+        "date": null,
+        "total_amount": "65.00"
+    },
+    "engine": "pypdf2",
+    "raw_text": "INVOICE\nInvoice Number: INV-1001\nInvoice Date: 2025-08-08\nVendor: ACME Corp.\nItem\nQuantity\nPrice\nWidget A\n2\n$10.00\nWidget B\n3\n$15.00\nTotal: $65.00\n"
+}

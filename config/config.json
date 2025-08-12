@@ -1,0 +1,13 @@
+{
+  "data_dir": "data",
+  "output_dir": "output",
+  "log_dir": "logs",
+  "regex_patterns": {
+    "invoice_number": "(?:Invoice\\s*#|Invoice\\s*No\\.?|Invoice\\s*Number)\\s*[:]?\\s*([A-Za-z0-9\\-]+)",
+    "date": "(\\d{2}/\\d{2}/\\d{4})",
+    "total_amount": "(?:Total\\s*[:]?|Amount\\s*Due\\s*[:]?)[^\\d]*([\\d,]+\\.\\d{2})"
+  },
+  "strict_validation": true,
+  "require_fields": ["invoice_number", "total_amount"],
+  "treat_fallback_as_error": true
+}

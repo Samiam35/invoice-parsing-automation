@@ -1,0 +1,1 @@
+[2025-08-12T17:56:21] corrupted_invoice.pdf | Readable only via fallback engine (treat_fallback_as_error)
